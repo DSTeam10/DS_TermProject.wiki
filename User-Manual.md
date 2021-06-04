@@ -31,11 +31,11 @@ Implemets the k-nearest neighbors vote.
 **Returns:**
 ***
 
-* **target : _target_name_**
+* **target : _target_name_**<br>
     Target name as a result of Scaling_KNN.
-* **train accuracy : _accuracy score for train set_**
+* **train accuracy : _accuracy score for train set_**<br>
     Result of accuracy score of train set
-* **test accuracy : _accuracy score for test set_**
+* **test accuracy : _accuracy score for test set_**<br>
     Result of accuracy score of test set
 <br><br>
 ***
