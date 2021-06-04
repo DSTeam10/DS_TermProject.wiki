@@ -1,4 +1,4 @@
-This is **User Manual** for Scaling_KNN parameters
+This is **User Manual** for Scaling_KNN's parameters
 <br><br>
 ### Scaling_KNN
 
