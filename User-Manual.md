@@ -1,14 +1,12 @@
 This is **User Manual** for Scaling_KNN parameters
-
-
+<br><br>
 ### Scaling_KNN
 
 > _method_ **Scling_KNN**(_data=data, feature=feature_list, target=target, scaling='standard', test_size=0.2, n_neighbors=5_)
 
 Supports three methods of scaling('standard', 'robust', 'minmax'). <br>
 Implemets the k-nearest neighbors vote.
-
-
+<br><br>
 ***
 **Parameters:**
 ***
@@ -28,8 +26,7 @@ Implemets the k-nearest neighbors vote.
     This function supports train_test_split. Put the size of test_size you want.
 * **n_neighbors : _int_**<br>
     This function use KNN algorithm. Put the number of neighbors to use for kneighbors queries.
-
-
+<br><br>
 ***
 **Returns:**
 ***
@@ -40,9 +37,10 @@ Implemets the k-nearest neighbors vote.
     Result of accuracy score of train set
 * **test accuracy : _accuracy score for test set_**
     Result of accuracy score of test set
-
-
+<br><br>
+***
 **Examples**
+***
 
 Code:
 
